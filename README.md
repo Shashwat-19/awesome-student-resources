@@ -51,6 +51,7 @@ Jump directly to any section:
 | **IBM Cloud**      | $200 first 30 days + 40+ always-free services (Watson, ML APIs) | https://www.ibm.com/cloud/free |
 | **Microsoft Azure for Students** | $100/year credits + 55+ always-free services | https://azure.microsoft.com/free/students |
 | **Oracle Cloud**   | $300 free trial + powerful always-free VMs | https://www.oracle.com/cloud/free/ |
+| **Simafri VPS for Students** | Free VPS (1 vCPU, 2 GB, 20 GB NVMe, root SSH) for 10 months at partner schools | https://www.simafri.com/en/free-vps-for-students/ |
 
 
 <div align="left">
