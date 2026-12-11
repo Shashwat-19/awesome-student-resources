@@ -159,6 +159,7 @@ Jump directly to any section:
 | **PickerSpin**           | Free spin-the-wheel and random name picker for classroom use — no signup. Ad-supported. Provably fair (built on the browser's Web Crypto API, with a public page to verify the math) | https://pickerspin.co |
 | **SpinWheelNames**       | Free spin-the-wheel and random name picker for classroom use — no signup, no ads. Provably fair (crypto-secure random, not Math.random, with a public 100,000-spin fairness test) | https://spinwheelnames.com |
 | **Ripple**               | Free focus app for Android and iOS 16+ that blocks short videos and games during study hours. Rule changes need a 15-minute cooldown or a friend's unlock code, it can't be uninstalled on impulse, and it runs fully offline with no ads or account | https://ripplefocus.github.io/en/ |
+| **PDF Office**           | 1 year of Premium free for students who sign in with a verified .ac.in, .edu or .edu.xx email. On-device PDF editor and converter for Android, Windows and web; no card, no auto-renewal | https://pdfoffice.giantrock.org/students |
 
 
 <div align="left">
