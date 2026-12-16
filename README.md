@@ -161,6 +161,7 @@ Jump directly to any section:
 | **Ripple**               | Free focus app for Android and iOS 16+ that blocks short videos and games during study hours. Rule changes need a 15-minute cooldown or a friend's unlock code, it can't be uninstalled on impulse, and it runs fully offline with no ads or account | https://ripplefocus.github.io/en/ |
 | **PDF Office**           | 1 year of Premium free for students who sign in with a verified .ac.in, .edu or .edu.xx email. On-device PDF editor and converter for Android, Windows and web; no card, no auto-renewal | https://pdfoffice.giantrock.org/students |
 | **Rokvault**             | 1 year of Premium free for students with a verified .ac.in, .edu or .edu.xx email; starts automatically at first sign-in, once per email. Zero-knowledge, post-quantum password manager with passkeys, 2FA codes and developer secrets | https://rokvault.giantrock.org/students/ |
+| **NOVIP** | About 100 free campus tools (PDF merge, ID photo compression, final-grade calculation) — no login, no watermark, files processed locally in the browser; free for everyone, no student verification required | https://novip.site |
 
 
 <div align="left">
