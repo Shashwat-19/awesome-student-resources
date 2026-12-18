@@ -112,6 +112,7 @@ Jump directly to any section:
 |------|----------|------|
 | **Academic Homepage Template** | Clean academic personal website template built with HTML, CSS, and JavaScript; no build step or framework required, making it easy to customize and deploy with GitHub Pages. | https://github.com/Arvid-pku/Academic-Homepage-Template |
 | **Academic Pages** | Ready-to-fork GitHub Pages template for academic personal websites, supporting publications, talks, teaching, projects, blog posts, and CV content. | https://github.com/academicpages/academicpages.github.io |
+| **Liite** | 60% off yearly Pro ($28.80/year instead of $72) and Business for students with a school email; portfolio, link-in-bio and small sites | https://liite.co/education |
 
 <div align="left">
   <a href="#-categories">
