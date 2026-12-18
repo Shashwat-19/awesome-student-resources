@@ -255,6 +255,7 @@ Jump directly to any section:
 
 - [Awesome Study Tools](https://github.com/studyarena-com/awesome-study-tools#readme) - Curated directory of 176 study and learning tools by category and region.
 - [AIGuideDZ](https://aiguidedz.com/ai-guide.html) - Free, student-friendly guides comparing ChatGPT, Claude, Gemini, and other AI tools.
+- [DevDeals Student Discounts](https://devdeals.dev/student-discounts) - Index of student offers for AI and developer tools (Claude, ChatGPT, Cursor, GitHub Copilot and more), each checked against the vendor's official page and dated.
 - [ShipFree](https://shipfree.dev/) - Curated directory of 154 free credits and offers for student developers, verified weekly with expiry and change tracking.
 
 ---
