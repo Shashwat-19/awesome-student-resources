@@ -218,6 +218,7 @@ Jump directly to any section:
 | **Deepnote**                | Free team plan for students with unlimited projects and collaborative data science features  | https://deepnote.com |
 | **Camber**                  | AI-powered scientific computing with free CPU hours, storage, and LLM credits for students   | https://camber.cloud |
 | **UtilifyAI Quiz Generator** | Free, no-login AI PDF-to-Quiz generator and [PDF compressor](https://utilifyai.com/tools/pdf-compress/) for students. Upload any lecture PDF, DOCX, or textbook chapter to generate interactive multiple-choice practice exams with instant grading and answer explanations | https://utilifyai.com/tools/ai-quiz/ |
+| **WinkLingo**               | Free 4-accent English shadowing studio, semantic search over 770K+ YouTube videos & 1.8M+ film clips, and free bilingual YouTube subtitle extension (Chrome/Edge/Firefox) | https://winklingo.com/en/shadowing |
 
 <div align="left">
   <a href="#-categories">
