@@ -220,6 +220,7 @@ Jump directly to any section:
 | **Camber**                  | AI-powered scientific computing with free CPU hours, storage, and LLM credits for students   | https://camber.cloud |
 | **UtilifyAI Quiz Generator** | Free, no-login AI PDF-to-Quiz generator and [PDF compressor](https://utilifyai.com/tools/pdf-compress/) for students. Upload any lecture PDF, DOCX, or textbook chapter to generate interactive multiple-choice practice exams with instant grading and answer explanations | https://utilifyai.com/tools/ai-quiz/ |
 | **WinkLingo**               | Free 4-accent English shadowing studio, semantic search over 770K+ YouTube videos & 1.8M+ film clips, and free bilingual YouTube subtitle extension (Chrome/Edge/Firefox) | https://winklingo.com/en/shadowing |
+| **Health Vietnam**          | Free, no-login open-source health informatics toolkit: 5 installable clinical/nutrition SKILL.md agent skills, zero-auth Streamable HTTP Remote MCP server (https://healthvietnam.com/mcp, 5 read-only tools), 16 core (41 total) medical calculators (SI mmol/L & mg/dL, WHO Asia-Pacific cutoffs), and 15-language medical guides (CC BY 4.0, educational only) | https://github.com/healthvietnam/healthvietnam.com |
 
 <div align="left">
   <a href="#-categories">
