@@ -162,6 +162,7 @@ Jump directly to any section:
 | **PDF Office**           | 1 year of Premium free for students who sign in with a verified .ac.in, .edu or .edu.xx email. On-device PDF editor and converter for Android, Windows and web; no card, no auto-renewal | https://pdfoffice.giantrock.org/students |
 | **Rokvault**             | 1 year of Premium free for students with a verified .ac.in, .edu or .edu.xx email; starts automatically at first sign-in, once per email. Zero-knowledge, post-quantum password manager with passkeys, 2FA codes and developer secrets | https://rokvault.giantrock.org/students/ |
 | **Kiri**                 | Free focus timer for study sessions on a laptop: Pomodoro or any length from 5 to 120 minutes, a task list and brown noise, no sign-up required. Full version is a one-time purchase, no subscription | https://project-kiri.com/timer/study |
+| **Free Graph Paper**     | Free printable math, engineering, isometric, polar, and coordinate plane graph paper PDF generator — no sign-up required, ad-supported | https://freegraphpaper.org |
 
 
 <div align="left">
