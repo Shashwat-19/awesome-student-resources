@@ -258,6 +258,7 @@ Jump directly to any section:
 - [AIGuideDZ](https://aiguidedz.com/ai-guide.html) - Free, student-friendly guides comparing ChatGPT, Claude, Gemini, and other AI tools.
 - [DevDeals Student Discounts](https://devdeals.dev/student-discounts) - Index of student offers for AI and developer tools (Claude, ChatGPT, Cursor, GitHub Copilot and more), each checked against the vendor's official page and dated.
 - [ShipFree](https://shipfree.dev/) - Curated directory of 154 free credits and offers for student developers, verified weekly with expiry and change tracking.
+- [Free LLM API Hub](https://freellmapihub.com) - Dated, sourced directory of free tiers and trial credits from 60+ LLM API providers, with a no-auth JSON API for student projects.
 
 ---
 
