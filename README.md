@@ -130,6 +130,7 @@ Jump directly to any section:
 | **FutureLearn**         | Access to short duration courses with options to get certificates for a fee | https://www.futurelearn.com |
 | **Great Learning Academy** | Beginner courses with certificates across data science, cloud computing, and business analytics | https://www.greatlearning.in/academy |
 | **Microsoft Learn**     | Interactive learning paths, labs, and certification vouchers in Microsoft technologies such as Azure, Microsoft 365, Power Platform | https://learn.microsoft.com |
+| **Nail Excel**          | Free Pro access for 12 months with a verified school email, including Excel exercises, workbook projects and timed interview tests | https://nailexcel.com/free-excel-course-for-students |
 | **OpenLearn**           | Courses from The Open University covering many domains with flexible start dates | https://www.open.edu/openlearn/free-courses |
 | **Scivra** | Interactive 3D science labs for high school physics, chemistry and biology that run in the browser; first labs free to try | https://www.scivra.com |
 | **Swayam**              | Indian government platform offering courses from top Indian universities with certification options | https://swayam.gov.in |
