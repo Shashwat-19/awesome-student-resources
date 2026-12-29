@@ -164,6 +164,7 @@ Jump directly to any section:
 | **Kiri**                 | Free focus timer for study sessions on a laptop: Pomodoro or any length from 5 to 120 minutes, a task list and brown noise, no sign-up required. Full version is a one-time purchase, no subscription | https://project-kiri.com/timer/study |
 | **Free Graph Paper**     | Free printable math, engineering, isometric, polar, and coordinate plane graph paper PDF generator — no sign-up required, ad-supported | https://freegraphpaper.org |
 | **JLPT Read**            | Free no-login Japanese study tools (furigana converter, KanjiVG stroke order, printable kana/kanji PDF worksheets, 24 illustrated vocab topics) plus ad-free N5–N1 graded audio stories; optional Pro for full library | https://jlptread.com/words/worksheet |
+| **HSK Read**             | Graded Chinese stories for HSK 1–6 (a few at 7–9) with optional pinyin, translations, synthesized audio and comprehension questions; free to read on the web, free account has daily limits, optional paid Pro | https://hskread.com/articles |
 
 
 <div align="left">
