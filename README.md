@@ -217,6 +217,7 @@ Jump directly to any section:
 |-----------------------------|-----------------------------------------------------------------------------------------------|------|
 | **Escriba**                 | Free, open-source Chrome extension that records lectures or meetings and transcribes them with your own free Gemini key | https://alvarogarrido10.github.io/escriba/ |
 | **HuggingFace**             | Free GPU hours and access to advanced ML models for experimentation and research             | https://huggingface.co |
+| **Omi Plus**                | Six months free of four AI products (Omi CLI, Omi Work, Omi Done, Omi TeamUp) for students with a school, college or university email; no card, nothing renews | https://builditomi.com/students |
 | **OpenAI Student Programs** | Free or discounted API credits (region-based) for GPT, DALL·E, Whisper, and more             | https://openai.com |
 | **Deepnote**                | Free team plan for students with unlimited projects and collaborative data science features  | https://deepnote.com |
 | **Camber**                  | AI-powered scientific computing with free CPU hours, storage, and LLM credits for students   | https://camber.cloud |
